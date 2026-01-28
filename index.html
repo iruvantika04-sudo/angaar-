@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angaar - Authentic Indian Cuisine | Bhopal</title>
+    <meta name="description" content="Experience the finest North Indian cuisine at Angaar, Bhopal. Veg & Non-Veg specialties with authentic flavors.">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>अंगार</h1>
+                <span class="logo-subtitle">ANGAAR</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#booking" class="nav-link">Book Table</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-tagline">हर Bite में आग</span>
+                <h1 class="hero-title">Experience the<br><span class="highlight">Fire of Flavors</span></h1>
+                <p class="hero-description">Authentic North Indian cuisine crafted with passion, served with tradition</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#booking" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Authentic Flavors</h3>
+                    <p>Traditional recipes passed down through generations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>Expert Chefs</h3>
+                    <p>Masterfully crafted dishes by experienced culinary artists</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Premium quality ingredients sourced daily</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Exceptional Service</h3>
+                    <p>Warm hospitality and memorable dining experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Our Specialties</span>
+                <h2 class="section-title">Explore Our Menu</h2>
+                <p class="section-description">From traditional vegetarian delights to succulent non-veg specialties</p>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="veg">Vegetarian</button>
+                <button class="menu-tab" data-tab="non-veg">Non-Vegetarian</button>
+            </div>
+
+            <!-- Vegetarian Menu -->
+            <div class="menu-content active" id="veg">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Mix Veg</h3>
+                            <span class="price">₹240</span>
+                        </div>
+                        <p class="menu-item-description">Fresh seasonal vegetables in aromatic spices</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Malai Kofta</h3>
+                            <span class="price">₹280</span>
+                        </div>
+                        <p class="menu-item-description">Creamy cottage cheese dumplings in rich gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Methi Matar Malai</h3>
+                            <span class="price">₹300</span>
+                        </div>
+                        <p class="menu-item-description">Fenugreek and peas in silky cream sauce</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Kaju Curry</h3>
+                            <span class="price">₹320</span>
+                        </div>
+                        <p class="menu-item-description">Cashews in royal Mughlai style gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Methi Mushroom</h3>
+                            <span class="price">₹300</span>
+                        </div>
+                        <p class="menu-item-description">Mushrooms with fenugreek in creamy sauce</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Mushroom Masala</h3>
+                            <span class="price">₹280</span>
+                        </div>
+                        <p class="menu-item-description">Button mushrooms in spicy tomato gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Butter Masala</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Cottage cheese in buttery tomato cream sauce</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Kadhai Paneer</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Cottage cheese with bell peppers in spicy gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Handi</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Paneer cooked in traditional earthen pot style</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Silbatta</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Stone-ground spices with cottage cheese</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Palak Paneer</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Cottage cheese in creamy spinach gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Punjabi</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Authentic Punjabi style cottage cheese curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Tikka Masala</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Grilled paneer in tangy tikka gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Matar Paneer</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Green peas and cottage cheese in curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Shahi Paneer</h3>
+                            <span class="price">₹280</span>
+                        </div>
+                        <p class="menu-item-description">Royal cottage cheese in rich cashew gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Paneer Angaara</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-item-description">Our signature fiery paneer specialty</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Aloo Gobhi Adraki</h3>
+                            <span class="price">₹240</span>
+                        </div>
+                        <p class="menu-item-description">Potato and cauliflower with ginger</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Dum Aloo</h3>
+                            <span class="price">₹240</span>
+                        </div>
+                        <p class="menu-item-description">Baby potatoes in Kashmiri style gravy</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Dal Fry</h3>
+                            <span class="price">₹180</span>
+                        </div>
+                        <p class="menu-item-description">Tempered yellow lentils</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Dal Tadka</h3>
+                            <span class="price">₹200</span>
+                        </div>
+                        <p class="menu-item-description">Yellow lentils with aromatic tempering</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Non-Vegetarian Menu -->
+            <div class="menu-content" id="non-veg">
+                <div class="menu-grid">
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h3>Butter Chicken Half</h3>
+                            <span class="price">₹350</span>
+                        </div>
+                        <p class="menu-item-description">Classic creamy tomato butter chicken</p>
+                    </div>
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h3>Butter Chicken Full</h3>
+                            <span class="price">₹650</span>
+                        </div>
+                        <p class="menu-item-description">Classic creamy tomato butter chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Handi Chicken Half</h3>
+                            <span class="price">₹350</span>
+                        </div>
+                        <p class="menu-item-description">Traditional earthen pot style chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Handi Chicken Full</h3>
+                            <span class="price">₹650</span>
+                        </div>
+                        <p class="menu-item-description">Traditional earthen pot style chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Silbatta Half</h3>
+                            <span class="price">₹350</span>
+                        </div>
+                        <p class="menu-item-description">Stone-ground spices chicken curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Silbatta Full</h3>
+                            <span class="price">₹650</span>
+                        </div>
+                        <p class="menu-item-description">Stone-ground spices chicken curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Gharwala Half</h3>
+                            <span class="price">₹325</span>
+                        </div>
+                        <p class="menu-item-description">Home-style chicken curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Gharwala Full</h3>
+                            <span class="price">₹600</span>
+                        </div>
+                        <p class="menu-item-description">Home-style chicken curry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Kadhai Chicken Half</h3>
+                            <span class="price">₹325</span>
+                        </div>
+                        <p class="menu-item-description">Chicken with bell peppers in kadhai</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Kadhai Chicken Full</h3>
+                            <span class="price">₹600</span>
+                        </div>
+                        <p class="menu-item-description">Chicken with bell peppers in kadhai</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Tawa Chicken Half</h3>
+                            <span class="price">₹325</span>
+                        </div>
+                        <p class="menu-item-description">Griddle-cooked spicy chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Tawa Chicken Full</h3>
+                            <span class="price">₹600</span>
+                        </div>
+                        <p class="menu-item-description">Griddle-cooked spicy chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Dhaba Half</h3>
+                            <span class="price">₹325</span>
+                        </div>
+                        <p class="menu-item-description">Rustic dhaba-style chicken</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Dhaba Full</h3>
+                            <span class="price">₹600</span>
+                        </div>
+                        <p class="menu-item-description">Rustic dhaba-style chicken</p>
+                    </div>
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h3>Chicken Tikka Masala</h3>
+                            <span class="price">₹650</span>
+                        </div>
+                        <p class="menu-item-description">Grilled chicken in tikka masala gravy</p>
+                    </div>
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h3>Chicken Rara</h3>
+                            <span class="price">₹650</span>
+                        </div>
+                        <p class="menu-item-description">Chicken with minced chicken in spicy gravy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <span class="section-tagline">Reserve Your Spot</span>
+                    <h2 class="section-title">Book a Table</h2>
+                    <p>Experience the finest dining at Angaar. Reserve your table and let us prepare a memorable meal for you.</p>
+                    <div class="booking-features">
+                        <div class="booking-feature">
+                            <div class="feature-icon-small">⏰</div>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="booking-feature">
+                            <div class="feature-icon-small">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bhopal, Madhya Pradesh</p>
+                            </div>
+                        </div>
+                        <div class="booking-feature">
+                            <div class="feature-icon-small">🎉</div>
+                            <div>
+                                <h4>Special Events</h4>
+                                <p>Private parties & catering available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-form-container">
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-group">
+                            <label for="bookingName">Full Name *</label>
+                            <input type="text" id="bookingName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingPhone">Phone Number *</label>
+                            <input type="tel" id="bookingPhone" name="phone" required pattern="[0-9]{10}">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingEmail">Email</label>
+                            <input type="email" id="bookingEmail" name="email">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingDate">Date *</label>
+                                <input type="date" id="bookingDate" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookingTime">Time *</label>
+                                <input type="time" id="bookingTime" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingGuests">Number of Guests *</label>
+                            <select id="bookingGuests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7-10">7-10 People</option>
+                                <option value="10+">More than 10</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingMessage">Special Requests</label>
+                            <textarea id="bookingMessage" name="message" rows="4" placeholder="Any special requirements or dietary restrictions?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Reserve Table</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-overlay"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tagline">Our Story</span>
+                    <h2 class="section-title">Where Tradition Meets Passion</h2>
+                    <p class="about-text">At Angaar, we believe in the power of authentic flavors. Our name, meaning "ember" or "fire," represents the passion and heat that goes into every dish we create. From traditional vegetarian delights to succulent non-vegetarian specialties, each recipe is crafted with care and respect for culinary tradition.</p>
+                    <p class="about-text">Our expert chefs bring years of experience and a deep understanding of North Indian cuisine, using only the finest ingredients and time-honored cooking techniques. Whether it's the smoky richness of our tandoor dishes or the creamy comfort of our curries, every bite tells a story of dedication and love for food.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Dishes</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tagline">Follow Us</span>
+                <h2 class="section-title">@angaar_bhopal</h2>
+                <p class="section-description">See what's cooking and join our food-loving community</p>
+                <a href="https://www.instagram.com/angaar_bhopal/" target="_blank" class="btn btn-primary">Follow on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tagline">Get in Touch</span>
+                    <h2 class="section-title">Contact Us</h2>
+                    <p>Have questions or special requests? We'd love to hear from you.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:9131910814">+91 9131910814</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:irfank092003@gmail.com">irfank092003@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bhopal, Madhya Pradesh, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>Social Media</h4>
+                                <a href="https://www.instagram.com/angaar_bhopal/" target="_blank">@angaar_bhopal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email *</label>
+                            <input type="email" id="contactEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text" id="contactSubject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h2>अंगार</h2>
+                        <span>ANGAAR</span>
+                    </div>
+                    <p>Experience authentic North Indian cuisine with a modern touch. Every dish crafted with passion and tradition.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#booking">Book Table</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Sunday</li>
+                        <li>11:00 AM - 11:00 PM</li>
+                        <li>Kitchen closes at 10:30 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="tel:9131910814">+91 9131910814</a></li>
+                        <li><a href="mailto:irfank092003@gmail.com">irfank092003@gmail.com</a></li>
+                        <li><a href="https://www.instagram.com/angaar_bhopal/" target="_blank">@angaar_bhopal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Angaar Restaurant. All rights reserved. | Crafted with ❤️ for food lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h3 class="modal-title">Success!</h3>
+            <p class="modal-message" id="modalMessage"></p>
+            <button class="btn btn-primary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
